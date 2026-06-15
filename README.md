@@ -1,5 +1,5 @@
 # T-Display-Distance-Calculator
-Uses Google's Distance Matrix API to display driving time between addresses. It [Lilygo's T-Display ](https://lilygo.cc/en-us/products/t-display) to display that information with merely USB-C power or a 3.7v battery.
+Uses Google's Distance Matrix API to display driving time between addresses. It uses [Lilygo's T-Display ](https://lilygo.cc/en-us/products/t-display) to display that information with merely USB-C power or a 3.7v battery.
 I recommend posting the T-Display on a wall so you can easily glance at it. You can use
 [this model](https://www.printables.com/model/339237-lilygo-t-display-s3-without-header-pins-case) on printables if you'd like it to look nicer.
 
