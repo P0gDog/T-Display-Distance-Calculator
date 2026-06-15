@@ -23,6 +23,11 @@ I recommend posting the T-Display on a wall so you can easily glance at it. You 
 https://espressif.github.io/arduino-esp32/package_esp32_index.json
 ```
 - Select the Lilygo T-Display as the board.
+- Download the following libraries:
+```
+TFT_eSPI by Bodmer
+ArduinoJson by Benoit Blanchon
+```
 
 ## Deployment
 
