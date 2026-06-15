@@ -4,6 +4,7 @@ I recommend posting the T-Display on a wall so you can easily glance at it. You 
 [this model](https://www.printables.com/model/339237-lilygo-t-display-s3-without-header-pins-case) on printables if you'd like it to look nicer.
 
 [![MIT License](https://img.shields.io/badge/License-MIT-green.svg)](https://choosealicense.com/licenses/mit/) ![Arduino IDE](https://img.shields.io/badge/Arduino%20IDE-%2300979D.svg?style=for-the-badge&logo=Arduino&logoColor=white)
+<img width="2569" height="1501" alt="image" src="https://github.com/user-attachments/assets/61026688-9922-4aab-8db3-d5f118445a52" />
 
 
 ## Features
